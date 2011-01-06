@@ -10,10 +10,11 @@ include_once("path/to/arc/ARC2.php");
 ## Accessing and using ARC components
 Once the static ARC2 class is made available, you can load the components with simple method calls and start using them:
 
-'''$parser = ARC2::getRDFParser();
+```php
+$parser = ARC2::getRDFParser();
 $parser->parse('http://example.com/foaf.ttl');
 $triples = $parser->getTriples();
-'''
+```
 
 ## Database requirements
 Some components need a MySQL database (for example the RDF store and the SPARQL engine). The database has to be set up in advance, but ARC will auto-create the necessary tables. A single DB can be used for multiple ARC stores, you can provide a custom name for each store which is then used as a table prefix.
@@ -21,7 +22,8 @@ Some components need a MySQL database (for example the RDF store and the SPARQL 
 ## Configuration options
 Configuration options can be provided during any class instantiation. Dynamically loaded sub-components will inherit their caller's configuration. This allows you to specify certain settings once, without having to worry about them later:
 
-'''$config = array(
+```php
+$config = array(
   /* db */
   'db_host' => 'localhost', /* default: localhost */
   'db_name' => 'my_db',
@@ -38,25 +40,27 @@ Configuration options can be provided during any class instantiation. Dynamicall
   'sem_html_formats' => 'rdfa microformats',
 );
 $store = ARC2::getStore($config);
-'''
+```
 
 ## Error collection
 Similar to the configuration settings that are passed to sub-components, any processing error that occurs will be logged and forwarded to the calling component:
 
-'''$rs = $store->query('...');
+```php
+$rs = $store->query('...');
 if ($errs = $store->getErrors()) {
   /* $errs contains errors from the store and any called 
      sub-component such as the query processor, parsers, or
      the web reader */
   ...
 }
-'''
+```
 Sometimes, the error log can grow quite large which can cause memory issues. ARC lets you set the maximum number of errors before it stops proceeding via the "max_errors" configuration option (see example below, default is 25).
 
 ## A complete example
 Detailed component descriptions are available in the other documentation sections. Here is a quick example that hopefully illustrates how ARC2 works:
 
-'''include_once("path/to/arc/ARC2.php");
+```php
+include_once("path/to/arc/ARC2.php");
 
 $config = array(
   /* db */
@@ -93,4 +97,4 @@ if ($rows = $store->query($q, 'rows')) {
 }
 
 echo $r ? '<ul>' . $r . '</ul>' : 'no named persons found';
-'''
+```
