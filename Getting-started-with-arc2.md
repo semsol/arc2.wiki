@@ -3,9 +3,9 @@ ARC2 is a complete rewrite of ARC1. We tried to incorporate all the feedback we 
 ## Setup
 ARC2 introduces a static class which is all that needs to be included. Any other component can then be loaded via ARC2, without the need to know the exact path to the class file.
 
-'''php
+```php
 include_once("path/to/arc/ARC2.php");
-'''
+```
 
 ## Accessing and using ARC components
 Once the static ARC2 class is made available, you can load the components with simple method calls and start using them:
