@@ -27,4 +27,4 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 * [[List of Plugins]]
 
 ## History
-The sources have been published on github after the author announced he'd stop the development. More details here : [http://arc.semsol.org/community/arc-dev/archives/2011/01/4D25D65D.2020207@semsol.com](http://arc.semsol.org/community/arc-dev/archives/2011/01/4D25D65D.2020207@semsol.com)
+The sources have been published on github after the author announced he'd stop the development. [More details in the archives](http://groups.google.com/group/arc-dev/browse_frm/month/2011-03)
