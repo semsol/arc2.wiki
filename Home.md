@@ -1,5 +1,5 @@
 ## License
-ARC2 is available under 2 licenses: The [http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231](W3C Software License) or the [http://www.gnu.org/copyleft/gpl.html](GPL).
+ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231) or the [http://www.gnu.org/copyleft/gpl.html](GPL).
 
 ## Mailing list
 [arc-dev](http://groups.google.com/group/arc-dev) (maintained by Stéphane Corlosquet, formerly at [http://arc.semsol.org/community/arc-dev](http://arc.semsol.org/community/arc-dev))
