@@ -43,3 +43,12 @@ $config = array(
 $store = ARC2::getStore($config);
 ...
 ```
+
+## Available Extractors
+
+    * dc (title, link, and meta tags)
+    * erdf
+    * microformats (xfn, rel-tag, rel-bookmark, rel-nofollow, rel-directory, rel-license, hcard, hcalendar, hatom, hreview, xfolk, hresume, address, and geolocation)
+    * openid
+    * posh-rdf (custom definitions)
+    * rdfa
