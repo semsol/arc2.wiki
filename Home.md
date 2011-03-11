@@ -8,7 +8,7 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 * [[Getting Started with ARC2]]
 * [[Internal Structures]]
 * [[Parsing RDF]]
-* [[Using the RDF Store]]
+* [[Using ARC's RDF Store]]
 * [[SPARQL Endpoint Setup]]
 * [[Serializing ARC structures]]
 * [[Extracting RDF from HTML]]
