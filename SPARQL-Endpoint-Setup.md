@@ -47,6 +47,6 @@ echo $ep->getResult();
 
 In case of an empty request, the endpoint will generate an HTML form. Custom result formats such as SPARQL/JSON can be specified via HTTP Accept Headers, or by adding a "format" argument to the request URI.
 
-The endpoint also supports a "[http://en.wikipedia.org/wiki/JSON#JSONP](jsonp)" or "callback" parameter which will wrap JSON results in parentheses and prepend the passed parameter value (e.g. &callback=handleSPARQLResult).
+The endpoint also supports a "[jsonp](http://en.wikipedia.org/wiki/JSON#JSONP)" or "callback" parameter which will wrap JSON results in parentheses and prepend the passed parameter value (e.g. &callback=handleSPARQLResult).
 
 API keys for read (select, ask, describe, construct, dump) and/or write (load, insert, delete) operations, can be passed via a "key" parameter. 
