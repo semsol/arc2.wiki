@@ -266,12 +266,12 @@ class ARC2_DataWikiPlugin extends ARC2_Class {
             <h1>ARC Data Wiki (v' . ARC2::getVersion() . ')</h1>
             <p>
               This Web space allows the manipulation of RDF documents via 
-              <a href="http://arc.semsol.org/docs/v2/sparql+">SPARQL+</a> 
+              <a href="https://github.com/semsol/arc2/wiki/SPARQL%2B">SPARQL+</a> 
               (or, more precisely, a slightly tweaked version of it which 
               accepts INSERT and DELETE queries without an explicitly specified target graph).
             </p>
             <p>
-              <a href="http://arc.semsol.org/download/plugins/data_wiki">Plugin Documentation</a>
+              <a href="https://github.com/semsol/arc2/wiki/Plugins:-Data-Wiki">Plugin Documentation</a>
             </p>
           </body>
         </html>
