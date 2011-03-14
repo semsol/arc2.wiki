@@ -1,4 +1,4 @@
-ARC's SPARQL parser covers the complete SPARQL grammar and can be used as a stand-alone component:
+ARC's SPARQL parser covers the complete [SPARQL grammar](http://www.w3.org/TR/rdf-sparql-query/#grammar) and can be used as a stand-alone component:
 ```php
 /* ARC2 static class inclusion */ 
 include_once('path/to/arc/ARC2.php');
