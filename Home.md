@@ -71,6 +71,6 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 
 
 ## History
-ARC [started in 2004](http://lists.w3.org/Archives/Public/www-rdf-interest/2004Jul/0112.html) as a lightweight RDF system for parsing and serializing RDF/XML files. It later evolved into a more complete framework with storage and query functionality. At the beginning of 2011, ARC2 had become one of the world's most-installed RDF libraries. Nevertheless, active code development had to be discontinued due to lack of funds and the inability to efficiently implement the ever-growing stack of RDF specifications.
+ARC [started in 2004](http://lists.w3.org/Archives/Public/www-rdf-interest/2004Jul/0112.html) as a lightweight RDF system for parsing and serializing RDF/XML files. It later evolved into a more complete framework with storage and query functionality. By 2011, ARC2 had become one of the most-installed RDF libraries. Nevertheless, active code development had to be discontinued due to lack of funds and the inability to efficiently implement the ever-growing stack of RDF specifications.
 
 The sources continue to be available to the community through github. [More details in the archives](http://groups.google.com/group/arc-dev/browse_frm/month/2011-03)
