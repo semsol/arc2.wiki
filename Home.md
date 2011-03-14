@@ -63,6 +63,13 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 ## Triggers
 * [[How to write triggers for ARC]]
 
+## See also
+* [ARC2 Starter Pack](http://tuukka.sioc-project.org/arc2-starter-pack/)
+* [Graphite RDF Library for PHP](http://graphite.ecs.soton.ac.uk/)
+* [Moriarty](http://code.google.com/p/moriarty/)
+* [EasyRDF](http://www.aelius.com/njh/easyrdf/)
+
+
 ## History
 ARC [started in 2004](http://lists.w3.org/Archives/Public/www-rdf-interest/2004Jul/0112.html) as a lightweight RDF system for parsing and serializing RDF/XML files. It later evolved into a more complete framework with storage and query functionality. At the beginning of 2011, ARC2 had become one of the world's most-installed RDF libraries. Nevertheless, active code development had to be discontinued due to lack of funds and the inability to efficiently implement the ever-growing stack of RDF specifications.
 
