@@ -16,7 +16,7 @@ SELECT ?person WHERE {
 }
 ```
 
-By default, extension functions are enabled in ARC's RDF Store class, but disabled in the Endpoint class, as they could introduce security risks. In order to activate them in your endpoint, add a store_allow_extension_functions option to your configuration array:
+By default, extension functions are enabled in ARC's RDF Store class, but disabled in the Endpoint class, as they could introduce security risks. In order to activate them in your endpoint, add a `store_allow_extension_functions` option to your configuration array:
 ```php
 $config = array(
   ...
