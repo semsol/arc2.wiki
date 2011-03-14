@@ -1,10 +1,11 @@
+
 ## License
 ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231) or the [GPL](http://www.gnu.org/copyleft/gpl.html).
 
 ## Mailing list
 [arc-dev](http://groups.google.com/group/arc-dev) (formerly at arc.semsol.org, now maintained by Stéphane Corlosquet)
 
-## Documentation
+## Core Documentation
 * [[Getting Started with ARC2]]
 * [[Internal Structures]]
 * [[Parsing RDF Formats]]
@@ -16,15 +17,21 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 * [[Resource Helper Class]]
 * [[HTTP Reader]]
 * [[SPARQL+]]
-* [[SPARQLScript]]
 * [[SPARQL Extension Functions]]
+
+## Advanced Features and Components
 * [[Stand-alone SPARQL Parsing]]
+* [[SPARQLScript]]
 * [[Turtle Templates]]
-* [[How to write triggers for ARC]]
 
 ## Plugins
 * [[How to write plugins for ARC2]]
 * [[List of Plugins]]
 
+## Triggers
+* [[How to write triggers for ARC]]
+
 ## History
-The sources have been published on github after the author announced he'd stop the development. [More details in the archives](http://groups.google.com/group/arc-dev/browse_frm/month/2011-03)
+ARC [started in 2004](http://lists.w3.org/Archives/Public/www-rdf-interest/2004Jul/0112.html) as a lightweight RDF system for parsing and serializing RDF/XML files. It later evolved into a more complete framework with storage and query functionality. At the beginning of 2011, ARC2 had become one of the world's most-installed RDF libraries. Nevertheless, active code development had to be discontinued due to lack of funds and the inability to efficiently implement the ever-growing stack of RDF specifications.
+
+The sources continue to be available to the community through github. [More details in the archives](http://groups.google.com/group/arc-dev/browse_frm/month/2011-03)
