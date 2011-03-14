@@ -1,7 +1,6 @@
 ## Example
-```php
 The Triples Visualizer Plugin can generate graphviz files and images. It needs two configuration parameters and an ARC triples array as input:
-
+```php
 /* ARC2 static class inclusion */ 
 include_once('path/to/arc/ARC2.php');
 
