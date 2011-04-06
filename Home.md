@@ -7,7 +7,7 @@ It's free, open-source, easy to use, and runs in most web server environments (i
 ConNeg-capable Web Reader
     Support for proxies, redirects, and Content Negotiation
 Various parsers
-    RDF/XML, Turtle, SPARQL + SPOG, Legacy XML, HTML tag soup, RSS 2.0, Google Social Graph API JSON
+    RDF/XML, N-Triples, Turtle, SPARQL + SPOG, Legacy XML, HTML tag soup, RSS 2.0, Google Social Graph API JSON
 Serializers
     N-Triples, RDF/JSON, RDF/XML, Turtle, SPOG dumps
 2 internal structures
