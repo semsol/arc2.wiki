@@ -21,7 +21,7 @@ $reader->activate($path);
 ```
 
 ## Format detection
-The activate() method has to be called already.
+The activate() method has to have been called already.
 ```php
 $format = $reader->getFormat(); // e.g. "html", "turtle", "rdfxml", etc. 
 ```
