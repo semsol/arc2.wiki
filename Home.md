@@ -52,7 +52,9 @@ SPARQLScript
 
     SPARQL-based scripting and output templating
 
+## Download
 
+[Download](https://github.com/semsol/arc2/tarball/master) the latest version of ARC2
 
 ## License
 ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231) or the [GPL](http://www.gnu.org/copyleft/gpl.html).
