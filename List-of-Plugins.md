@@ -12,6 +12,13 @@ The Triples Visualizer Plugin generates graphviz/dot files and also SVG or bitma
 * Author: Luis A. Paulo
 
 
+## [JIT Serializer and Endpoint](https://github.com/Knurg/arc2/wiki/JIT-Serializer-Plugin-and-JIT-Endpoint)
+A serializer plugin for the Javascript Infovis Toolkit with an implemented visual endpoint for triple data.
+
+* Requirements: ARC2 (2008-08-04 or later), Javascript Infovis Toolkit, JQuery
+* Authors: M. Fichtner, G. Hohmann 
+
+
 ## [Exhibit JSON Serializer](http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_ExhibitJSONSerializerPlugin.php)
 An Exhibit JSON Serializer Plugin.
 
