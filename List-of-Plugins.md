@@ -32,12 +32,16 @@ A TriX Serializer Plugin.
 * Requirements: ARC2
 * Author: Keith Alexander 
 
+The above link is dead, but it still exists [in the wayback machine](http://web.archive.org/web/20100611171038/http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_TriXSerializerPlugin.php). 
+
 
 ## [RDFa Serializer](http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_RDFaSerializerPlugin.php)
 An RDFa Serializer Plugin.
 
 * Requirements: ARC2
 * Author: Keith Alexander 
+
+The above link is dead, but it still exists [in the wayback machine](http://web.archive.org/web/20100611180234/http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_RDFaSerializerPlugin.php). 
 
 
 ## [Index Utilities](http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_IndexUtilsPlugin.php)
@@ -46,12 +50,16 @@ Utilities for working with ARC structures (e.g. filter, merge, or diff).
 * Requirements: ARC2
 * Author: Keith Alexander 
 
+The above link is dead, but it still exists [in the wayback machine](http://web.archive.org/web/20100611171012/http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_IndexUtilsPlugin.php). 
+
 
 ## [SPARQL Serializer](http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_SPARQLSerializerPlugin.php)
 A plugin that creates a SPARQL query string from an array of query structures .
 
 * Requirements: ARC2
 * Author: Keith Alexander 
+
+The above link is dead, but it still exists [in the wayback machine](http://web.archive.org/web/20100611171033/http://n2.talis.com/svn/playground/kwijibo/PHP/arc/plugins/trunk/ARC2_SPARQLSerializerPlugin.php). 
 
 
 ## [File System Synchronizer](http://www.peterkrantz.com/2008/arc-filesync-plugin1/)
