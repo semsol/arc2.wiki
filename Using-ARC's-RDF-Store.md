@@ -1,4 +1,3 @@
-
 ## Setup
 An ARC Store is instantiated like any other component:
 ```php
@@ -44,40 +43,47 @@ The default query() method returns an associative array with two keys: "query_ti
 
 **query('SELECT ?fname ...')**
 ```php
-$duration = $rs['query_time'];
-$rows = $rs['result']['rows'];
-$row = $rows[0];
-$val = $row['fname'];
+// Results:
+// $rs['query_time']                  Duration
+// $rs['result']['rows']              Rows
+// $rs['result']['rows'][0]           First row
+// $rs['result']['rows'][1]           Second row
+// $rs['result']['rows'][1]['fname']  Second row result by "SPARQL variable" name
 ```
 
 **query('SELECT ?fname ...', 'rows')**
 ```php
-$rows = $rs;
+// Results:
+// $rs   Rows
 ...
 ```
 
 **query('ASK ...')**
 ```php
-$duration = $rs['query_time'];
-$true_or_false = $rs['result'];
+// Results:
+// $rs['query_time']  Duration
+// $rs['result']      TRUE or FALSE
 ```
 
 **query('ASK ...', 'raw')**
 ```php
-$true_or_false = $rs;
+// Results:
+// $rs   TRUE or FALSE
 ```
 
 **query('DESCRIBE <http://example.com/>...')**
 ```php
-$duration = $rs['query_time'];
-$index = $rs['result'];
-$res = $index['http://example.com/'];
+// Results:
+// $rs['query_time']                     Duration
+// $rs['result']                         Index
+// $rs['result']['http://example.com/']  Index res
 ```
 The index format is described in [[Internal Structures]].
 
 **query('DESCRIBE <http://example.com/>...', 'raw')**
 ```php
-$index = $rs;
+// Results:
+// $rs   Index
 ...
 ```
 
@@ -85,34 +91,38 @@ $index = $rs;
 
 **query('LOAD ...')**
 ```php
-$duration = $rs['query_time'];
-$added_triples = $rs['result']['t_count'];
-$load_time = $rs['result']['load_time'];
-$index_update_time = $rs['result']['index_update_time'];
+// Results:
+// $rs['query_time']                   Duration
+// $rs['result']['t_count']            Added triples
+// $rs['result']['load_time']          Load time
+// $rs['result']['index_update_time']  Index update time
 ```
 
 **query('LOAD ...', 'raw')**
 ```php
-$added_triples = $rs['t_count'];
-$load_time = $rs['load_time'];
-$index_update_time = $rs['index_update_time'];
+// Results:
+// $rs['t_count']            Added triples
+// $rs['load_time']          Load time
+// $rs['index_update_time']  Index update time
 ```
 
 **query('INSERT ...')** works analogue to LOAD
 
 **query('DELETE ...')**
 ```php
-$duration = $rs['query_time'];
-$removed_triples = $rs['result']['t_count'];
-$delete_time = $rs['result']['delete_time'];
-$index_update_time = $rs['result']['index_update_time'];
+// Results:
+// $rs['query_time']                   Duration
+// $rs['result']['t_count']            Removed triples
+// $rs['result']['delete_time']        Delete time
+// $rs['result']['index_update_time']  Index update time
 ```
 
 **query('DELETE ...', 'raw')**
 ```php
-$removed_triples = $rs['t_count'];
-$delete_time = $rs['delete_time'];
-$index_update_time = $rs['index_update_time'];
+// Results:
+// $rs['t_count']            Removed triples
+// $rs['delete_time']        Delete time
+// $rs['index_update_time']  Index update time
 ```
 
 **query('DUMP)** creates (and outputs) a store backup (see dump method below), the result format parameter has no effect
