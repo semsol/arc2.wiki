@@ -4,6 +4,12 @@ An ARC2 -> Graph Gear Plugin
 * Requirements: ARC2
 * Author: Patrick Murray-John
 
+## [LH Tools](http://wordpress.org/extend/plugins/lh-tools/)
+LH Tools is a wordpress plugin that enables a sparql endpoint for for WordPress sites. This enables semantic querying of WordPress data either from the site itself or from external providers of RDF triples.
+
+* Requirements: ARC2 (2008-08-04 or later), Wordpress, write access to a temp directory
+* Author: Shawfactor
+
 
 ## [Triples Visualizer](https://github.com/semsol/arc2/wiki/Plugins:-Triples-Visualizer)
 The Triples Visualizer Plugin generates graphviz/dot files and also SVG or bitmap graphics.
