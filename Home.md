@@ -1,6 +1,6 @@
 ## Easy RDF and SPARQL for LAMP systems
 ARC is a flexible RDF system for semantic web and PHP practitioners.
-It's free, open-source, easy to use, and runs in most web server environments (it's PHP 5.3 E_STRICT-compliant).
+It's free, open-source, easy to use, and runs in most web server environments (it's PHP 5.3 `E_STRICT`-compliant).
 
 ## Features
 
