@@ -25,7 +25,7 @@ Configuration options can be provided during any class instantiation. Dynamicall
 ```php
 $config = array(
   /* db */
-  'db_host' => 'localhost', /* default: localhost */
+  'db_host' => '127.0.0.1', /* default: localhost */
   'db_name' => 'my_db',
   'db_user' => 'user',
   'db_pwd' => 'secret',
