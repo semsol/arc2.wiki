@@ -4,57 +4,58 @@ It's free, open-source, easy to use, and runs in most web server environments (i
 
 ## Features
 
-ConNeg-capable Web Reader
+### ConNeg-capable Web Reader
 
-    Support for proxies, redirects, and Content Negotiation
+Support for proxies, redirects, and Content Negotiation.
 
-Various parsers
+### Various parsers
 
-    RDF/XML, N-Triples, Turtle, SPARQL + SPOG, Legacy XML, HTML tag soup, RSS 2.0, Google Social Graph API JSON
+RDF/XML, N-Triples, Turtle, SPARQL + SPOG, Legacy XML, HTML tag soup, RSS 2.0, Google Social Graph API JSON…
 
-Serializers
+### Serializers
 
-    N-Triples, RDF/JSON, RDF/XML, Turtle, SPOG dumps
+N-Triples, RDF/JSON, RDF/XML, Turtle, SPOG dumps…
 
-2 internal structures
+### Two internal structures
 
-    resource-centric processing, statement-centric processing
+- resource-centric processing;
+- statement-centric processing.
 
-RDF Storage (using MySQL)
+### RDF Storage (using MySQL)
 
-    SPARQL SELECT, ASK, DESCRIBE, CONSTRUCT, + aggregates, LOAD, INSERT, and DELETE
+SPARQL `SELECT`, `ASK`, `DESCRIBE`, `CONSTRUCT`, + aggregates, `LOAD`, `INSERT`, and `DELETE`.
 
-SPARQL Endpoint Class
+### SPARQL Endpoint Class
 
-    Set up a compliant SPARQL endpoint with 3 lines of code
+Set up a compliant SPARQL endpoint with 3 lines of code.
 
-SemHTML RDF extractors
+### SemHTML RDF extractors
 
-    DC, eRDF, microformats, OpenID, RDFa
+DC, eRDF, microformats, OpenID, RDFa…
 
-RemoteStore Class
+### RemoteStore Class
 
-    Query remote SPARQL endpoints as if they were local stores (results are returned as native PHP arrays)
+Query remote SPARQL endpoints as if they were local stores (results are returned as native PHP arrays).
 
-Turtle templating
+### Turtle templating
 
-    Generate dynamic graphs
+Generate dynamic graphs.
 
-Plugins
+### Plugins
 
-    Extend ARC with your own, custom extensions
+Extend ARC with your own custom extensions.
 
-Triggers
+### Triggers
 
-    Register event handlers for selected SPARQL Query types
+Register event handlers for selected SPARQL Query types.
 
-SPARQLScript
+### SPARQLScript
 
-    SPARQL-based scripting and output templating
+SPARQL-based scripting and output templating.
 
 ## Download
 
-[Download](https://github.com/semsol/arc2/tarball/master) the latest version of ARC2
+[Download](https://github.com/semsol/arc2/tarball/master) the latest version of ARC2.
 
 ## <a name="license"></a>License
 ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231) or the [GPL](http://www.gnu.org/copyleft/gpl.html).
@@ -98,4 +99,4 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 ## History
 ARC [started in 2004](http://lists.w3.org/Archives/Public/www-rdf-interest/2004Jul/0112.html) as a lightweight RDF system for parsing and serializing RDF/XML files. It later evolved into a more complete framework with storage and query functionality. By 2011, ARC2 had become one of the most-installed RDF libraries. Nevertheless, active code development had to be discontinued due to lack of funds and the inability to efficiently implement the ever-growing stack of RDF specifications.
 
-The sources continue to be available to the community through github.
+The sources continue to be available to the community through GitHub.
