@@ -12,10 +12,11 @@ $vals = $_POST;
 $vals['link'] = $vals['res'];
 $vals['now'] = date('Y-m-d', time());
 
-$obj = ARC2::getComponent('Class'); /* any component will do */
+$obj = ARC2::getComponent('Class',$config); /* any component will do */
 $index = $obj->getFilledTemplate($template, $vals);
 $turtle = $obj->toTurtle($index);
 ```
+Note that the configuration must contains the prefixes used in the template (in the example above 'rss' and 'dcc' should be defined in $config).
 
 ARC auto-detects the different value types and creates triples accordingly. If the type is not obvious (e.g. the rss:link URL values are usually serialized as literals), a typing hint can be passed with the value array:
 ```php
