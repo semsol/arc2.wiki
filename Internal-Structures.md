@@ -18,7 +18,7 @@ A single triple array can contain the following keys:
 * **p**
     the property URI (or a Variable) 
 * **o**
-    the subject value (a URI, Bnode ID, Literal, or Variable) 
+    the object value (a URI, Bnode ID, Literal, or Variable) 
 * **s_type**
     "uri", "bnode", or "var" 
 * **o_type**
