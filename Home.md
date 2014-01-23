@@ -94,6 +94,7 @@ ARC2 is available under 2 licenses: The [W3C Software License](http://www.w3.org
 * [Graphite RDF Library for PHP](http://graphite.ecs.soton.ac.uk/)
 * [Moriarty](http://code.google.com/p/moriarty/)
 * [EasyRDF](http://www.aelius.com/njh/easyrdf/)
+* [Erfurt](http://erfurt-framework.org/)
 
 
 ## History
