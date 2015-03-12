@@ -10,6 +10,8 @@ An ARC2 -> Graph Gear Plugin
 * Requirements: ARC2
 * Author: Patrick Murray-John
 
+The above link is dead, but it still exists [in the wayback machine](http://web.archive.org/web/20110820090839/http://www.patrickgmj.net/node/171)
+
 ## [Triples Visualizer](https://github.com/semsol/arc2/wiki/Plugins:-Triples-Visualizer)
 The Triples Visualizer Plugin generates graphviz/dot files and also SVG or bitmap graphics.
 
