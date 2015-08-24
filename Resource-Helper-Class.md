@@ -5,7 +5,7 @@ While ARC is mainly based on [array structures](https://github.com/semsol/arc2/w
 $conf = array(
   'ns' => array(
     'rdf' => 'http://www.w3.org/1999/02/22-rdf-syntax-ns#',
-    'rdfs => 'http://www.w3.org/2000/01/rdf-schema#',
+    'rdfs' => 'http://www.w3.org/2000/01/rdf-schema#',
     'dbpedia' => 'http://dbpedia.org/ontology/'
   ),
   ...
