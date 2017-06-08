@@ -34,7 +34,7 @@ LOAD <http://example.com/> INTO <http://example.com/archive>
 (LOAD in SPARQL+ is syntactically compatible with SPARUL.)
 
 
-##INSERT Example
+## INSERT Example
 ```php
 INSERT INTO <http://example.com/> {
  <#foo> <bar> "baz" . 
