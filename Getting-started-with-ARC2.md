@@ -40,6 +40,9 @@ $config = array(
   'sem_html_formats' => 'rdfa microformats',
 );
 $store = ARC2::getStore($config);
+// since version 2.3+
+$store->createDBCon();
+$store->setup();
 ```
 
 ## Error collection
@@ -73,6 +76,9 @@ $config = array(
   'max_errors' => 100,
 );
 $store = ARC2::getStore($config);
+// since version 2.3+
+$store->createDBCon();
+
 if (!$store->isSetUp()) {
   $store->setUp();
 }
