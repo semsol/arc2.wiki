@@ -1,6 +1,14 @@
 ARC2 is a complete rewrite of ARC1. We tried to incorporate all the feedback we received, especially requests by people used to PHP frameworks, and new to RDF. Here we go:
 
-## Setup
+## Setup (via composer)
+
+It is recommended to setup ARC2 using composer.
+
+```php
+require 'vendor/autoload.php';
+```
+
+### Setup (classic way)
 ARC2 introduces a static class which is all that needs to be included. Any other component can then be loaded via ARC2, without the need to know the exact path to the class file.
 
 ```php
