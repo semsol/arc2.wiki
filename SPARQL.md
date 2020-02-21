@@ -1,3 +1,7 @@
+**IMPORTANT**: :exclamation: This documents is **outdated** and superseded by https://github.com/semsol/arc2/blob/master/doc/SPARQL-support.md
+
+---
+
 ARC supports all [SPARQL Query Language](http://www.w3.org/TR/rdf-sparql-query/) features ([to a certain extent](http://www.w3.org/2001/sw/DataAccess/tests/implementations)) and also a number of pragmatic extensions such as aggregates (AVG / COUNT / MAX / MIN / SUM) and write mechanisms. I tried to keep the changes to the SPARQL specification at a minimum, so that the existing grammar parser and store functionality can be re-used, and also to stick to ARC's flat learning curve.
 
 This page documents the core differences between SPARQL and what is called "SPARQL+" in ARC2.
