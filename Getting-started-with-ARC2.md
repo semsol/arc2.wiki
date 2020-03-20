@@ -9,13 +9,14 @@ require 'vendor/autoload.php';
 ```
 
 ### Setup (classic way)
-ARC2 introduces a static class which is all that needs to be included. Any other component can then be loaded via ARC2, without the need to know the exact path to the class file.
 
-Be warned that this method might have issues loading certain classes (See e.g. [this issue](https://github.com/semsol/arc2/issues/140)). If you run into such problems, use the composer-based method above instead.
+ARC2 introduces a static class which is all that needs to be included. Any other component can then be loaded via ARC2, without the need to know the exact path to the class file.
 
 ```php
 include_once("path/to/arc/ARC2.php");
 ```
+
+Be warned though that this method might have issues loading certain classes (See e.g. [this issue](https://github.com/semsol/arc2/issues/140)). If you run into such problems, use the composer-based method above instead.
 
 ## Accessing and using ARC components
 Once the static ARC2 class is made available, you can load the components with simple method calls and start using them:
