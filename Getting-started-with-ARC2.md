@@ -11,7 +11,7 @@ require 'vendor/autoload.php';
 ### Setup (classic way)
 ARC2 introduces a static class which is all that needs to be included. Any other component can then be loaded via ARC2, without the need to know the exact path to the class file.
 
-Be warned that this method might have issues loading certain classes (See e.g. #140). If you run into such problems, use the composer-based method above instead.
+Be warned that this method might have issues loading certain classes (See e.g. [this issue](https://github.com/semsol/arc2/issues/140)). If you run into such problems, use the composer-based method above instead.
 
 ```php
 include_once("path/to/arc/ARC2.php");
