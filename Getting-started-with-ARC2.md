@@ -27,7 +27,9 @@ $parser->parse('http://example.com/foaf.ttl');
 $triples = $parser->getTriples();
 ```
 
-## Database requirements
+## Requirements
+ARC2 requires the XML PHP extension. 
+
 Some components need a MySQL database (for example the RDF store and the SPARQL engine). The database has to be set up in advance, but ARC will auto-create the necessary tables. A single DB can be used for multiple ARC stores, you can provide a custom name for each store which is then used as a table prefix.
 
 ## Configuration options
